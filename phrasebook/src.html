@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>対訳フラッシュカード</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm study companion, one sentence at a time, nothing else competing.
+   IDEA: a two-part flash card torn from a pad: question on top, answer below the perforation.
+   PICTURE: the card itself fills the screen; the sentence is the hero.
+   COLOUR and TYPE: deep indigo top, paper bottom, vermilion accent; Noto Sans JP + system scripts.
+   LAYOUT: thin header bar, top half Japanese, dashed fold, bottom half foreign; settings sheet. */
+:root{color-scheme:light dark;
+--top:light-dark(#1f2a5c,#141a3a);--topink:#f4f1ea;
+--paper:light-dark(#f7f4ec,#1d1d22);--ink:light-dark(#1b1b1f,#ecebe6);
+--mute:light-dark(#6b6a72,#9c9ba6);--acc:#e2462f;--line:light-dark(#d9d3c4,#34343c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 "Noto Sans JP",system-ui,sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+#app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr 1fr}
+header{display:flex;gap:8px;align-items:center;padding:calc(env(safe-area-inset-top) + 8px) 12px 8px;background:var(--top);color:var(--topink);border-bottom:1px solid rgba(255,255,255,.08)}
+header .lang{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+header .lang::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid rgba(255,255,255,.25);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;min-height:36px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.icon{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:transparent;color:inherit;font-size:18px;cursor:pointer;display:grid;place-items:center}
+.half{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px max(6vw,20px);text-align:center;cursor:pointer}
+#top{background:var(--top);color:var(--topink)}
+#bot{background:var(--paper);border-top:2px dashed var(--line)}
+.meta{position:absolute;top:12px;left:16px;right:16px;display:flex;justify-content:space-between;font-size:13px;opacity:.7}
+#bot .meta{color:var(--mute);opacity:1}
+#ja{font-size:clamp(26px,6.4vw,46px);font-weight:700;line-height:1.3;text-wrap:balance;max-width:22em}
+#fl{font-size:clamp(26px,6.4vw,46px);font-weight:500;line-height:1.3;text-wrap:balance;max-width:22em;transition:opacity .25s,transform .25s}
+#fl.hide{opacity:0;transform:translateY(8px)}
+#fl[lang=th]{font-family:"Noto Sans Thai",Thonburi,Tahoma,sans-serif}
+#fl[lang=ar]{font-family:"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif;font-size:clamp(30px,7vw,50px)}
+#fl[lang=zh]{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+#fl[lang=ko]{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+.hint{position:absolute;bottom:calc(env(safe-area-inset-bottom) + 14px);left:0;right:0;font-size:13px;color:var(--mute);text-align:center;pointer-events:none}
+#top .hint{bottom:14px;color:rgba(244,241,234,.55)}
+#say{position:absolute;right:14px;bottom:calc(env(safe-area-inset-bottom) + 10px);width:48px;height:48px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 14px rgba(226,70,47,.35)}
+#say[hidden]{display:none}
+#warn{font-size:13px;color:var(--acc);margin-top:14px;min-height:1em}
+.bar{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);transition:width .2s}
+/* sheet */
+#sheet{position:fixed;inset:0;background:rgba(10,12,30,.5);display:none;align-items:flex-end;justify-content:center;z-index:5}
+#sheet.open{display:flex}
+.panel{background:var(--paper);color:var(--ink);width:min(560px,100%);max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 20px calc(env(safe-area-inset-bottom) + 20px)}
+.panel h2{font-size:20px;margin:0 0 12px}
+.panel h3{font-size:14px;color:var(--mute);font-weight:500;margin:18px 0 8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:10px;padding:8px 12px;min-height:44px;font:inherit;font-size:15px;cursor:pointer}
+.opt[aria-pressed=true]{background:var(--top);color:#fff;border-color:var(--top)}
+.row{display:flex;align-items:center;gap:12px}
+input[type=range]{flex:1;accent-color:var(--acc);height:44px}
+.done{margin-top:20px;width:100%;min-height:48px;border-radius:12px;border:0;background:var(--acc);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+small.n{color:var(--mute);font-size:13px}
+@media(prefers-reduced-motion:reduce){#fl{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="lang" id="langs" role="group" aria-label="言語"></div>
+    <button class="icon" id="gear" aria-label="設定">⚙︎</button>
+  </header>
+  <section class="half" id="top" aria-label="上半分：戻る">
+    <div class="meta"><span id="cat"></span><span id="pos"></span></div>
+    <div id="ja"></div>
+    <div class="hint">上をタップで戻る</div>
+    <div class="bar" id="bar"></div>
+  </section>
+  <section class="half" id="bot" aria-label="下半分：進む">
+    <div class="meta"><span id="lname"></span><span></span></div>
+    <div id="fl" class="hide"></div>
+    <div id="warn"></div>
+    <div class="hint" id="bhint">下をタップで答えを表示</div>
+    <button id="say" hidden aria-label="もう一度発音">▶︎</button>
+  </section>
+</div>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-label="設定">
+  <div class="panel">
+    <h2>設定</h2>
+    <h3>カテゴリ</h3>
+    <div class="opts" id="cats"></div>
+    <h3>順番</h3>
+    <div class="opts" id="order">
+      <button class="opt" data-v="seq">順番どおり</button>
+      <button class="opt" data-v="rnd">シャッフル</button>
+    </div>
+    <h3>読み上げ速度</h3>
+    <div class="row"><input type="range" id="rate" min="0.5" max="1.2" step="0.1"><span id="rateV"></span></div>
+    <h3>その他</h3>
+    <div class="opts">
+      <button class="opt" id="rep">2回読む</button>
+      <button class="opt" id="jaSpeak">日本語も読む</button>
+      <button class="opt" id="restart">最初から</button>
+    </div>
+    <p><small class="n" id="vinfo"></small></p>
+    <button class="done" id="close">閉じる</button>
+  </div>
+</div>
+
+<script>
+{
+const DATA = /*DATA*/;
+const LANGS=[
+ {k:'en',i:1,n:'英語',v:'en-US'},{k:'de',i:2,n:'ドイツ語',v:'de-DE'},{k:'fr',i:3,n:'フランス語',v:'fr-FR'},
+ {k:'es',i:4,n:'スペイン語',v:'es-ES'},{k:'it',i:5,n:'イタリア語',v:'it-IT'},{k:'ko',i:6,n:'韓国語',v:'ko-KR'},
+ {k:'zh',i:7,n:'中国語',v:'zh-CN'},{k:'th',i:8,n:'タイ語',v:'th-TH'},{k:'ar',i:9,n:'アラビア語',v:'ar-SA'}];
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem('pb.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+ set(k,v){try{localStorage.setItem('pb.'+k,JSON.stringify(v))}catch(e){}}};
+let S={lang:store.get('lang','en'),cat:store.get('cat',-1),order:store.get('order','seq'),rate:store.get('rate',0.9),
+ rep:store.get('rep',false),jaSpeak:store.get('jaSpeak',false),idx:store.get('idx',0),seed:store.get('seed',1)};
+let deck=[],phase=0;
+
+function rng(seed){return()=>{seed=(seed*16807)%2147483647;return seed/2147483647}}
+function build(){
+  deck=[];DATA.forEach((c,ci)=>{if(S.cat===-1||S.cat===ci)c.s.forEach(s=>deck.push({c:c.c,s}))});
+  if(S.order==='rnd'){const r=rng(S.seed);for(let i=deck.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}}
+  if(S.idx>=deck.length)S.idx=0;
+}
+const L=()=>LANGS.find(l=>l.k===S.lang)||LANGS[0];
+
+let voices=[];
+function loadVoices(){try{voices=speechSynthesis.getVoices()}catch(e){voices=[]}info()}
+if('speechSynthesis'in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+function pick(tag){const p=tag.slice(0,2);return voices.find(v=>v.lang.replace('_','-')===tag)||voices.find(v=>v.lang.toLowerCase().startsWith(p))}
+function info(){
+  const l=L();const has=voices.length?!!pick(l.v):null;
+  $('warn').textContent=has===false?`この端末に${l.n}の音声がありません（端末の設定で追加できます）`:'';
+  $('vinfo').textContent=has?`${l.n}の音声：${pick(l.v).name}`:'';
+}
+function speak(){
+  if(!('speechSynthesis'in window))return;
+  const l=L(),text=deck[S.idx].s[l.i];
+  try{speechSynthesis.cancel()}catch(e){}
+  const times=S.rep?2:1;
+  const q=[];
+  if(S.jaSpeak)q.push([deck[S.idx].s[0],'ja-JP']);
+  for(let i=0;i<times;i++)q.push([text,l.v]);
+  q.forEach(([t,lang])=>{const u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=S.rate;const v=pick(lang);if(v)u.voice=v;speechSynthesis.speak(u)});
+}
+
+function render(){
+  const d=deck[S.idx],l=L();
+  $('cat').textContent=d.c;
+  $('pos').textContent=`${S.idx+1} / ${deck.length}`;
+  $('bar').style.width=((S.idx+1)/deck.length*100)+'%';
+  $('ja').textContent=d.s[0];
+  const fl=$('fl');fl.textContent=d.s[l.i];fl.lang=l.k;fl.dir=l.k==='ar'?'rtl':'ltr';
+  fl.classList.toggle('hide',phase===0);
+  $('lname').textContent=l.n;
+  $('say').hidden=phase===0;
+  $('bhint').textContent=phase===0?'下をタップで答えを表示':'下をタップで次へ';
+  store.set('idx',S.idx);
+}
+function fwd(){
+  if(phase===0){phase=1;render();speak()}
+  else{phase=0;S.idx=(S.idx+1)%deck.length;if(S.idx===0&&S.order==='rnd'){S.seed=(S.seed*48271)%2147483647||7;store.set('seed',S.seed);build()}render();try{speechSynthesis.cancel()}catch(e){}}
+}
+function back(){
+  try{speechSynthesis.cancel()}catch(e){}
+  if(phase===1){phase=0;render()}
+  else{S.idx=(S.idx-1+deck.length)%deck.length;phase=1;render();speak()}
+}
+
+function langChips(){
+  $('langs').innerHTML=LANGS.map(l=>`<button class="chip" data-k="${l.k}" aria-pressed="${l.k===S.lang}">${l.n}</button>`).join('');
+}
+function sheetUI(){
+  $('cats').innerHTML=[`<button class="opt" data-c="-1" aria-pressed="${S.cat===-1}">すべて (${DATA.reduce((a,c)=>a+c.s.length,0)})</button>`]
+   .concat(DATA.map((c,i)=>`<button class="opt" data-c="${i}" aria-pressed="${S.cat===i}">${c.c} (${c.s.length})</button>`)).join('');
+  document.querySelectorAll('#order .opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.order));
+  $('rate').value=S.rate;$('rateV').textContent='×'+(+S.rate).toFixed(1);
+  $('rep').setAttribute('aria-pressed',S.rep);$('jaSpeak').setAttribute('aria-pressed',S.jaSpeak);
+  info();
+}
+
+$('top').addEventListener('click',e=>{back()});
+$('bot').addEventListener('click',e=>{if(e.target.closest('#say'))return;fwd()});
+$('say').addEventListener('click',e=>{e.stopPropagation();speak()});
+$('langs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;S.lang=b.dataset.k;store.set('lang',S.lang);langChips();info();render();if(phase===1)speak()});
+$('gear').addEventListener('click',()=>{sheetUI();$('sheet').classList.add('open')});
+$('close').addEventListener('click',()=>$('sheet').classList.remove('open'));
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').classList.remove('open')});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.cat=+b.dataset.c;store.set('cat',S.cat);S.idx=0;phase=0;build();render();sheetUI()});
+$('order').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.order=b.dataset.v;store.set('order',S.order);if(S.order==='rnd'){S.seed=Math.floor(Math.random()*2e9)+1;store.set('seed',S.seed)}S.idx=0;phase=0;build();render();sheetUI()});
+$('rate').addEventListener('input',e=>{S.rate=+e.target.value;store.set('rate',S.rate);$('rateV').textContent='×'+S.rate.toFixed(1)});
+$('rep').addEventListener('click',()=>{S.rep=!S.rep;store.set('rep',S.rep);sheetUI()});
+$('jaSpeak').addEventListener('click',()=>{S.jaSpeak=!S.jaSpeak;store.set('jaSpeak',S.jaSpeak);sheetUI()});
+$('restart').addEventListener('click',()=>{S.idx=0;phase=0;render();$('sheet').classList.remove('open')});
+document.addEventListener('keydown',e=>{if($('sheet').classList.contains('open'))return;
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' '||e.key==='Enter'){e.preventDefault();fwd()}
+  else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();back()}});
+
+build();langChips();render();
+}
+</script>
+</body>
+</html>
