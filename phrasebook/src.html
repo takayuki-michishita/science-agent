@@ -58,6 +58,8 @@ header .lang::-webkit-scrollbar{display:none}
 input[type=range]{flex:1;accent-color:var(--acc);height:44px}
 .done{margin-top:20px;width:100%;min-height:48px;border-radius:12px;border:0;background:var(--acc);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
 button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+select{flex:1;min-height:44px;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);padding:0 10px}
+.tip{margin-top:6px;font-size:14px;color:var(--mute)}.tip summary{cursor:pointer;min-height:36px;color:var(--ink)}.tip p{margin:6px 0}
 small.n{color:var(--mute);font-size:13px}
 @media(prefers-reduced-motion:reduce){#fl{transition:none}}
 </style>
@@ -101,7 +103,15 @@ small.n{color:var(--mute);font-size:13px}
       <button class="opt" id="jaSpeak">日本語も読む</button>
       <button class="opt" id="restart">最初から</button>
     </div>
+    <h3 id="vh">声</h3>
+    <div class="row"><select id="vsel" aria-labelledby="vh"></select><button class="opt" id="vtest">試聴</button></div>
     <p><small class="n" id="vinfo"></small></p>
+    <details class="tip"><summary>もっときれいな声にするには</summary>
+      <p><b>iPhone / iPad：</b>設定 → アクセシビリティ → 読み上げコンテンツ → 声 → 言語を選び、「拡張」または「プレミアム」の声をダウンロード。ダウンロード後このページを開き直すと自動で選ばれます。</p>
+      <p><b>Mac：</b>システム設定 → アクセシビリティ → 読み上げコンテンツ → システムの声 → 声を管理 で同様に追加。</p>
+      <p><b>Android：</b>設定 → システム → 言語と入力 → 音声出力 で「Google 音声サービス」を選び、言語ごとの音声データ（高音質）をインストール。</p>
+      <p><b>パソコン：</b>Chrome なら「Google」の声、Edge なら「Natural」の声が高品質です（ネット接続が必要）。</p>
+    </details>
     <button class="done" id="close">閉じる</button>
   </div>
 </div>
@@ -131,11 +141,20 @@ const L=()=>LANGS.find(l=>l.k===S.lang)||LANGS[0];
 let voices=[];
 function loadVoices(){try{voices=speechSynthesis.getVoices()}catch(e){voices=[]}info()}
 if('speechSynthesis'in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
-function pick(tag){const p=tag.slice(0,2);return voices.find(v=>v.lang.replace('_','-')===tag)||voices.find(v=>v.lang.toLowerCase().startsWith(p))}
+const BAD=/compact|espeak|eloquence|albert|bad news|bahh|bells|boing|bubbles|cellos|wobble|zarvox|jester|organ|superstar|trinoids|whisper|good news|fred|junior|ralph|kathy|grandma|grandpa|rocko|shelley|sandy|reed|flo|eddy/i;
+function score(v,tag){let s=0;const n=v.name;
+  if(/premium/i.test(n))s+=120;if(/enhanced|拡張/i.test(n))s+=100;if(/natural|neural|online/i.test(n))s+=110;
+  if(/google/i.test(n))s+=80;if(/siri/i.test(n))s+=90;if(BAD.test(n))s-=200;
+  if(v.lang.replace('_','-')===tag)s+=10;if(v.default)s+=1;return s}
+function cands(tag){const p=tag.slice(0,2).toLowerCase();return voices.filter(v=>v.lang.toLowerCase().startsWith(p)).sort((a,b)=>score(b,tag)-score(a,tag))}
+function pick(tag){const c=cands(tag);if(!c.length)return null;const saved=store.get('voice.'+tag,null);return c.find(v=>v.voiceURI===saved)||c[0]}
 function info(){
   const l=L();const has=voices.length?!!pick(l.v):null;
-  $('warn').textContent=has===false?`この端末に${l.n}の音声がありません（端末の設定で追加できます）`:'';
-  $('vinfo').textContent=has?`${l.n}の音声：${pick(l.v).name}`:'';
+  $('warn').textContent=has===false?`この端末に${l.n}の音声がありません（設定の「もっときれいな声にするには」を参照）`:'';
+  const c=cands(l.v),cur=pick(l.v);$('vh').textContent=`${l.n}の声`;
+  $('vsel').innerHTML=c.length?c.map((v,i)=>`<option value="${i}"${v===cur?' selected':''}></option>`).join(''):'<option>なし</option>';
+  [...$('vsel').options].forEach((o,i)=>{if(c[i])o.textContent=c[i].name+(score(c[i],l.v)>=80?'（高品質）':'')});
+  $('vinfo').textContent=cur&&score(cur,l.v)<80?'高品質な声が見つかりません。下の方法で追加できます。':'';
 }
 function speak(){
   if(!('speechSynthesis'in window))return;
@@ -192,6 +211,9 @@ $('close').addEventListener('click',()=>$('sheet').classList.remove('open'));
 $('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').classList.remove('open')});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.cat=+b.dataset.c;store.set('cat',S.cat);S.idx=0;phase=0;build();render();sheetUI()});
 $('order').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.order=b.dataset.v;store.set('order',S.order);if(S.order==='rnd'){S.seed=Math.floor(Math.random()*2e9)+1;store.set('seed',S.seed)}S.idx=0;phase=0;build();render();sheetUI()});
+$('vsel').addEventListener('change',e=>{const l=L(),v=cands(l.v)[+e.target.value];if(v){store.set('voice.'+l.v,v.voiceURI);info();if(deck[S.idx])testSay()}});
+$('vtest').addEventListener('click',()=>testSay());
+function testSay(){const l=L();try{speechSynthesis.cancel()}catch(e){}const u=new SpeechSynthesisUtterance(deck[S.idx].s[l.i]);u.lang=l.v;u.rate=S.rate;const v=pick(l.v);if(v)u.voice=v;speechSynthesis.speak(u)}
 $('rate').addEventListener('input',e=>{S.rate=+e.target.value;store.set('rate',S.rate);$('rateV').textContent='×'+S.rate.toFixed(1)});
 $('rep').addEventListener('click',()=>{S.rep=!S.rep;store.set('rep',S.rep);sheetUI()});
 $('jaSpeak').addEventListener('click',()=>{S.jaSpeak=!S.jaSpeak;store.set('jaSpeak',S.jaSpeak);sheetUI()});
