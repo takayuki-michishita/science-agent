@@ -16,7 +16,8 @@
 "アンニョンハセヨ",
 "nǐ hǎo.",
 "sà wàt dii khráp",
-"marḥaban"
+"marḥaban",
+"Здравствуйте."
 ],
 [
 "おはようございます。",
@@ -32,7 +33,8 @@
 "チョウン アチミムニダ",
 "zǎo shàng hǎo.",
 "à run sà wàt khráp",
-"ṣabāḥ al-khayr"
+"ṣabāḥ al-khayr",
+"Доброе утро."
 ],
 [
 "こんばんは。",
@@ -48,7 +50,8 @@
 "アンニョンハセヨ",
 "wǎn shàng hǎo.",
 "sà wàt dii tɔɔn yen khráp",
-"masāʾ al-khayr"
+"masāʾ al-khayr",
+"Добрый вечер."
 ],
 [
 "おやすみなさい。",
@@ -64,7 +67,8 @@
 "アンニョンヒ チュムセヨ",
 "wǎn ān.",
 "raa trii sà wàt khráp",
-"tuṣbiḥ ʿalā khayr"
+"tuṣbiḥ ʿalā khayr",
+"Спокойной ночи."
 ],
 [
 "ありがとうございます。",
@@ -80,7 +84,8 @@
 "カムサハムニダ",
 "xiè xie.",
 "khɔ̀ɔp khun khráp",
-"shukran"
+"shukran",
+"Спасибо."
 ],
 [
 "どういたしまして。",
@@ -96,7 +101,8 @@
 "チョンマネヨ",
 "bú kè qì.",
 "mâi pen rai khráp",
-"ʿafwan"
+"ʿafwan",
+"Пожалуйста."
 ],
 [
 "すみません。",
@@ -112,7 +118,8 @@
 "シルレハムニダ",
 "bù hǎoyìsi.",
 "khɔ̌ɔ thôot khráp",
-"ʿafwan"
+"ʿafwan",
+"Извините."
 ],
 [
 "ごめんなさい。",
@@ -128,7 +135,8 @@
 "ミアナムニダ",
 "duì bù qǐ.",
 "khɔ̌ɔ thôot khráp",
-"āsif"
+"āsif",
+"Простите."
 ],
 [
 "お元気ですか？",
@@ -144,7 +152,8 @@
 "チャル チネセヨ？",
 "nǐ hǎo ma?",
 "sà baai dii mǎi khráp",
-"kayfa ḥāluk?"
+"kayfa ḥāluk?",
+"Как дела?"
 ],
 [
 "元気です。あなたは？",
@@ -160,7 +169,8 @@
 "チャル チネヨ。タンシヌンニョ？",
 "wǒ hěn hǎo. nǐ ne?",
 "sà baai dii khráp, lɛ́ɛo khun lâ khráp",
-"anā bi-khayr. wa-anta?"
+"anā bi-khayr. wa-anta?",
+"Хорошо. А у вас?"
 ],
 [
 "はじめまして。",
@@ -176,7 +186,8 @@
 "チョウム ペプケッスムニダ",
 "hěn gāo xìng rèn shí nǐ.",
 "yin dii thîi dâi rúu jàk khráp",
-"tasharrafnā"
+"tasharrafnā",
+"Очень приятно."
 ],
 [
 "さようなら。",
@@ -192,7 +203,8 @@
 "アンニョンヒ カセヨ",
 "zài jiàn.",
 "laa kɔ̀ɔn khráp",
-"maʿa s-salāma"
+"maʿa s-salāma",
+"До свидания."
 ],
 [
 "また明日。",
@@ -208,7 +220,8 @@
 "ネイル ポァヨ",
 "míng tiān jiàn.",
 "jəə kan phrûng níi khráp",
-"arāka ghadan"
+"arāka ghadan",
+"До завтра."
 ],
 [
 "はい。",
@@ -224,7 +237,8 @@
 "ネ",
 "shì.",
 "châi khráp",
-"naʿam"
+"naʿam",
+"Да."
 ],
 [
 "いいえ。",
@@ -240,7 +254,8 @@
 "アニヨ",
 "bú shì.",
 "mâi châi khráp",
-"lā"
+"lā",
+"Нет."
 ],
 [
 "お願いします。",
@@ -256,7 +271,8 @@
 "プタカムニダ",
 "qǐng.",
 "róp kuan dûai khráp",
-"min faḍlik"
+"min faḍlik",
+"Пожалуйста."
 ]
 ]
 },
@@ -277,7 +293,8 @@
 "チェ イルムン ケニムニダ",
 "wǒ jiào jiàn.",
 "phǒm chʉ̂ʉ kheen khráp",
-"ismī Ken"
+"ismī Ken",
+"Меня зовут Кен."
 ],
 [
 "あなたの名前は何ですか？",
@@ -293,7 +310,8 @@
 "イルミ ムォエヨ？",
 "nǐ jiào shén me míng zì?",
 "khun chʉ̂ʉ à rai khráp",
-"mā smuk?"
+"mā smuk?",
+"Как вас зовут?"
 ],
 [
 "私は日本人です。",
@@ -309,7 +327,8 @@
 "チョヌン イルボン サラミムニダ",
 "wǒ shì rì běn rén.",
 "phǒm pen khon yîi pùn khráp",
-"anā yābānī"
+"anā yābānī",
+"Я японец."
 ],
 [
 "私は東京から来ました。",
@@ -325,7 +344,8 @@
 "チョヌン トキョエソ ワッスムニダ",
 "wǒ lái zì dōng jīng.",
 "phǒm maa jàak too kiao khráp",
-"anā min Ṭōkyō"
+"anā min Ṭōkyō",
+"Я из Токио."
 ],
 [
 "どこから来ましたか？",
@@ -341,7 +361,8 @@
 "オディエソ ワッソヨ？",
 "nǐ cóng nǎ lǐ lái?",
 "khun maa jàak nǎi khráp",
-"min ayna anta?"
+"min ayna anta?",
+"Откуда вы?"
 ],
 [
 "私は学生です。",
@@ -357,7 +378,8 @@
 "チョヌン ハクセンイムニダ",
 "wǒ shì xué shēng.",
 "phǒm pen nák rian khráp",
-"anā ṭālib"
+"anā ṭālib",
+"Я студент."
 ],
 [
 "私は会社員です。",
@@ -373,7 +395,8 @@
 "チョヌン フェサウォニムニダ",
 "wǒ shì gōng sī zhí yuán.",
 "phǒm pen phá nák ngaan bɔɔ rí sàt khráp",
-"anā muwaẓẓaf"
+"anā muwaẓẓaf",
+"Я офисный работник."
 ],
 [
 "私は三十歳です。",
@@ -389,7 +412,8 @@
 "チョヌン ソルン サリムニダ",
 "wǒ sān shí suì.",
 "phǒm aa yú sǎam sìp pii khráp",
-"ʿumrī thalāthūn sana"
+"ʿumrī thalāthūn sana",
+"Мне тридцать лет."
 ],
 [
 "趣味は音楽です。",
@@ -405,7 +429,8 @@
 "チェ チュィミヌン ウマギムニダ",
 "wǒ de ài hào shì yīn yuè.",
 "ngaan à dì rêek khɔ̌ɔng phǒm khʉʉ don trii khráp",
-"hiwāyatī l-mūsīqā"
+"hiwāyatī l-mūsīqā",
+"Моё хобби — музыка."
 ],
 [
 "少し話せます。",
@@ -421,7 +446,8 @@
 "チョグム マラル ス イッソヨ",
 "wǒ huì shuō yìdiǎnr.",
 "phǒm phûut dâi nít nɔ̀ɔi khráp",
-"atakallamu qalīlan"
+"atakallamu qalīlan",
+"Я немного говорю."
 ],
 [
 "わかりません。",
@@ -437,7 +463,8 @@
 "モルゲッソヨ",
 "wǒ bù míng bái.",
 "phǒm mâi khâo jai khráp",
-"lā afham"
+"lā afham",
+"Я не понимаю."
 ],
 [
 "もう一度お願いします。",
@@ -453,7 +480,8 @@
 "ハン ボン ト マレ ジュセヨ",
 "qǐng zài shuō yí biàn.",
 "kà rú naa phûut ìik khráng khráp",
-"marra ukhrā min faḍlik"
+"marra ukhrā min faḍlik",
+"Повторите, пожалуйста."
 ],
 [
 "ゆっくり話してください。",
@@ -469,7 +497,8 @@
 "チョンチョニ マレ ジュセヨ",
 "qǐng shuō màn yì diǎn.",
 "kà rú naa phûut cháa cháa khráp",
-"takallam bi-buṭʾ min faḍlik"
+"takallam bi-buṭʾ min faḍlik",
+"Говорите медленнее, пожалуйста."
 ],
 [
 "英語を話せますか？",
@@ -485,7 +514,8 @@
 "ヨンオ ハル ス イッソヨ？",
 "nǐ huì shuō yīng yǔ ma?",
 "khun phûut phaa sǎa ang krìt dâi mǎi khráp",
-"hal tatakallamu l-injilīziyya?"
+"hal tatakallamu l-injilīziyya?",
+"Вы говорите по-английски?"
 ]
 ]
 },
@@ -506,7 +536,8 @@
 "イ サラムドゥルン チェ カジョギムニダ",
 "zhè shì wǒ de jiā rén.",
 "nîi khʉʉ khrɔ̂ɔp khrua khɔ̌ɔng phǒm khráp",
-"hādhihi ʿāʾilatī"
+"hādhihi ʿāʾilatī",
+"Это моя семья."
 ],
 [
 "父は医者です。",
@@ -522,7 +553,8 @@
 "アボジヌン ウィサイムニダ",
 "wǒ bàba shì yī shēng.",
 "phɔ̂ɔ khɔ̌ɔng phǒm pen mɔ̌ɔ khráp",
-"abī ṭabīb"
+"abī ṭabīb",
+"Мой отец — врач."
 ],
 [
 "母は先生です。",
@@ -538,7 +570,8 @@
 "オモニヌン ソンセンニミムニダ",
 "wǒ māma shì lǎo shī.",
 "mɛ̂ɛ khɔ̌ɔng phǒm pen khruu khráp",
-"ummī muʿallima"
+"ummī muʿallima",
+"Моя мать — учительница."
 ],
 [
 "兄が一人います。",
@@ -554,7 +587,8 @@
 "ヒョンイ ハン ミョン イッソヨ",
 "wǒ yǒu yí gè gēge.",
 "phǒm mii phîi chaai nʉ̀ng khon khráp",
-"ʿindī akh akbar"
+"ʿindī akh akbar",
+"У меня есть старший брат."
 ],
 [
 "妹は十歳です。",
@@ -570,7 +604,8 @@
 "ヨドンセンウン ヨル サリエヨ",
 "wǒ mèimei shí suì.",
 "nɔ́ɔng sǎao khɔ̌ɔng phǒm aa yú sìp khùap khráp",
-"ukhtī ṣ-ṣaghīra ʿumruhā ʿashr sanawāt"
+"ukhtī ṣ-ṣaghīra ʿumruhā ʿashr sanawāt",
+"Моей младшей сестре десять лет."
 ],
 [
 "子どもが二人います。",
@@ -586,7 +621,8 @@
 "アイガ トゥ ミョン イッソヨ",
 "wǒ yǒu liǎng gè hái zi.",
 "phǒm mii lûuk sɔ̌ɔng khon khráp",
-"ʿindī ṭiflān"
+"ʿindī ṭiflān",
+"У меня двое детей."
 ],
 [
 "夫は料理が上手です。",
@@ -602,7 +638,8 @@
 "ナムピョヌン ヨリルル チャレヨ",
 "wǒ zhàngfu hěn huì zuò fàn.",
 "sǎa mii khɔ̌ɔng phǒm tham aa hǎan kèng khráp",
-"zawjī yaṭbukhu jayyidan"
+"zawjī yaṭbukhu jayyidan",
+"Мой муж хорошо готовит."
 ],
 [
 "妻は銀行で働いています。",
@@ -618,7 +655,8 @@
 "アネヌン ウネンエソ イレヨ",
 "wǒ qīzi zài yín háng gōng zuò.",
 "phan rá yaa khɔ̌ɔng phǒm tham ngaan thîi thá naa khaan khráp",
-"zawjatī taʿmalu fī bank"
+"zawjatī taʿmalu fī bank",
+"Моя жена работает в банке."
 ],
 [
 "祖母は八十歳です。",
@@ -634,7 +672,8 @@
 "ハルモニヌン ヨドゥン サリエヨ",
 "wǒ nǎinai bā shí suì.",
 "yaai khɔ̌ɔng phǒm aa yú pɛ̀ɛt sìp pii khráp",
-"jaddatī ʿumruhā thamānūn sana"
+"jaddatī ʿumruhā thamānūn sana",
+"Моей бабушке восемьдесят лет."
 ],
 [
 "犬を飼っています。",
@@ -650,7 +689,8 @@
 "ケルル キウォヨ",
 "wǒ yǎng le yì zhī gǒu.",
 "phǒm líang mǎa khráp",
-"ʿindī kalb"
+"ʿindī kalb",
+"У меня есть собака."
 ],
 [
 "猫が好きです。",
@@ -666,7 +706,8 @@
 "コヤンイルル チョアヘヨ",
 "wǒ xǐ huān māo.",
 "phǒm chɔ̂ɔp mɛɛo khráp",
-"uḥibbu l-qiṭaṭ"
+"uḥibbu l-qiṭaṭ",
+"Я люблю кошек."
 ],
 [
 "友だちと住んでいます。",
@@ -682,7 +723,8 @@
 "チングワ カチ サラヨ",
 "wǒ hé péng yǒu yì qǐ zhù.",
 "phǒm yùu kàp phʉ̂an khráp",
-"askunu maʿa ṣadīq"
+"askunu maʿa ṣadīq",
+"Я живу с другом."
 ]
 ]
 },
@@ -703,7 +745,8 @@
 "ハナ、トゥル、セッ",
 "yī, èr, sān.",
 "nʉ̀ng, sɔ̌ɔng, sǎam",
-"wāḥid, ithnān, thalātha"
+"wāḥid, ithnān, thalātha",
+"Один, два, три."
 ],
 [
 "四、五、六。",
@@ -719,7 +762,8 @@
 "ネッ、タソッ、ヨソッ",
 "sì, wǔ, liù.",
 "sìi, hâa, hòk",
-"arbaʿa, khamsa, sitta"
+"arbaʿa, khamsa, sitta",
+"Четыре, пять, шесть."
 ],
 [
 "七、八、九、十。",
@@ -735,7 +779,8 @@
 "イルゴプ、ヨドル、アホプ、ヨル",
 "qī, bā, jiǔ, shí.",
 "jèt, pɛ̀ɛt, kâo, sìp",
-"sabʿa, thamāniya, tisʿa, ʿashara"
+"sabʿa, thamāniya, tisʿa, ʿashara",
+"Семь, восемь, девять, десять."
 ],
 [
 "今、何時ですか？",
@@ -751,7 +796,8 @@
 "チグム ミョッ シエヨ？",
 "xiàn zài jǐ diǎn?",
 "tɔɔn níi kìi moong khráp",
-"kam as-sāʿa al-ān?"
+"kam as-sāʿa al-ān?",
+"Который сейчас час?"
 ],
 [
 "三時です。",
@@ -767,7 +813,8 @@
 "セ シエヨ",
 "sān diǎn.",
 "bàai sǎam moong khráp",
-"as-sāʿa ath-thālitha"
+"as-sāʿa ath-thālitha",
+"Три часа."
 ],
 [
 "今日は月曜日です。",
@@ -783,7 +830,8 @@
 "オヌルン ウォリョイリエヨ",
 "jīn tiān shì xīng qī yī.",
 "wan níi wan jan khráp",
-"al-yawm huwa l-ithnayn"
+"al-yawm huwa l-ithnayn",
+"Сегодня понедельник."
 ],
 [
 "明日は土曜日です。",
@@ -799,7 +847,8 @@
 "ネイルン トヨイリエヨ",
 "míng tiān shì xīng qī liù.",
 "phrûng níi wan sǎo khráp",
-"ghadan huwa s-sabt"
+"ghadan huwa s-sabt",
+"Завтра суббота."
 ],
 [
 "昨日は日曜日でした。",
@@ -815,7 +864,8 @@
 "オジェヌン イリョイリオッソヨ",
 "zuó tiān shì xīng qī tiān.",
 "mʉ̂a waan wan aa thít khráp",
-"ams kāna l-aḥad"
+"ams kāna l-aḥad",
+"Вчера было воскресенье."
 ],
 [
 "誕生日は五月です。",
@@ -831,7 +881,8 @@
 "チェ センイルン オウォリエヨ",
 "wǒ de shēng rì zài wǔ yuè.",
 "phǒm kə̀ət dʉan phrʉ́t sà phaa khom khráp",
-"ʿīd mīlādī fī māyū"
+"ʿīd mīlādī fī māyū",
+"Мой день рождения в мае."
 ],
 [
 "朝七時に起きます。",
@@ -847,7 +898,8 @@
 "アチム イルゴプ シエ イロナヨ",
 "wǒ zǎo shàng qī diǎn qǐ chuáng.",
 "phǒm tʉ̀ʉn tɔɔn jèt moong cháao khráp",
-"astayqiẓu fī s-sābiʿa ṣabāḥan"
+"astayqiẓu fī s-sābiʿa ṣabāḥan",
+"Я встаю в семь утра."
 ],
 [
 "夜十一時に寝ます。",
@@ -863,7 +915,8 @@
 "パム ヨラン シエ チャヨ",
 "wǒ wǎn shàng shí yì diǎn shuì jiào.",
 "phǒm nɔɔn tɔɔn hâa thûm khráp",
-"anāmu fī l-ḥādiya ʿashra laylan"
+"anāmu fī l-ḥādiya ʿashra laylan",
+"Я ложусь спать в одиннадцать вечера."
 ],
 [
 "五分待ってください。",
@@ -879,7 +932,8 @@
 "オ ブンマン キダリョ ジュセヨ",
 "qǐng děng wǔ fēn zhōng.",
 "kà rú naa rɔɔ hâa naa thii khráp",
-"intaẓir khams daqāʾiq min faḍlik"
+"intaẓir khams daqāʾiq min faḍlik",
+"Подождите пять минут, пожалуйста."
 ],
 [
 "毎日勉強します。",
@@ -895,7 +949,8 @@
 "メイル コンブヘヨ",
 "wǒ měi tiān xué xí.",
 "phǒm rian thúk wan khráp",
-"adrusu kull yawm"
+"adrusu kull yawm",
+"Я учусь каждый день."
 ],
 [
 "週末は時間があります。",
@@ -911,7 +966,8 @@
 "チュマレヌン シガニ イッソヨ",
 "zhōu mò wǒ yǒu shí jiān.",
 "phǒm wâang wan yùt sùt sàp daa khráp",
-"ʿindī waqt fī ʿuṭlat nihāyat al-usbūʿ"
+"ʿindī waqt fī ʿuṭlat nihāyat al-usbūʿ",
+"В выходные у меня есть время."
 ]
 ]
 },
@@ -932,7 +988,8 @@
 "ペゴパヨ",
 "wǒ è le.",
 "phǒm hǐu lɛ́ɛo khráp",
-"anā jāʾiʿ"
+"anā jāʾiʿ",
+"Я голоден."
 ],
 [
 "のどがかわきました。",
@@ -948,7 +1005,8 @@
 "モンマルラヨ",
 "wǒ kě le.",
 "phǒm hǐu náam khráp",
-"anā ʿaṭshān"
+"anā ʿaṭshān",
+"Я хочу пить."
 ],
 [
 "水をください。",
@@ -964,7 +1022,8 @@
 "ムル ジュセヨ",
 "qǐng gěi wǒ shuǐ.",
 "khɔ̌ɔ náam nɔ̀ɔi khráp",
-"māʾ min faḍlik"
+"māʾ min faḍlik",
+"Воды, пожалуйста."
 ],
 [
 "コーヒーを一つください。",
@@ -980,7 +1039,8 @@
 "コピ ハン ジャン ジュセヨ",
 "qǐng gěi wǒ yì bēi kā fēi.",
 "khɔ̌ɔ kaa fɛɛ nʉ̀ng kɛ̂ɛo khráp",
-"qahwa wāḥida min faḍlik"
+"qahwa wāḥida min faḍlik",
+"Один кофе, пожалуйста."
 ],
 [
 "メニューを見せてください。",
@@ -996,7 +1056,8 @@
 "メニュパン ポヨ ジュセヨ",
 "qǐng gěi wǒ kàn cài dān.",
 "khɔ̌ɔ duu mee nuu nɔ̀ɔi khráp",
-"al-qāʾima min faḍlik"
+"al-qāʾima min faḍlik",
+"Меню, пожалуйста."
 ],
 [
 "これは何ですか？",
@@ -1012,7 +1073,8 @@
 "イゴスン ムォエヨ？",
 "zhè shì shén me?",
 "nîi khʉʉ à rai khráp",
-"mā hādhā?"
+"mā hādhā?",
+"Что это?"
 ],
 [
 "これにします。",
@@ -1028,7 +1090,8 @@
 "イゴルロ ハルケヨ",
 "wǒ yào zhè ge.",
 "ao an níi khráp",
-"sa-ākhudh hādhā"
+"sa-ākhudh hādhā",
+"Я возьму это."
 ],
 [
 "とてもおいしいです。",
@@ -1044,7 +1107,8 @@
 "チョンマル マシッソヨ",
 "fēi cháng hǎo chī.",
 "à rɔ̀ɔi mâak khráp",
-"innahu ladhīdh jiddan"
+"innahu ladhīdh jiddan",
+"Очень вкусно."
 ],
 [
 "肉は食べません。",
@@ -1060,7 +1124,8 @@
 "コギヌン アン モゴヨ",
 "wǒ bù chī ròu.",
 "phǒm mâi kin nʉ́a sàt khráp",
-"lā ākulu l-laḥm"
+"lā ākulu l-laḥm",
+"Я не ем мясо."
 ],
 [
 "魚が好きです。",
@@ -1076,7 +1141,8 @@
 "センソヌル チョアヘヨ",
 "wǒ xǐ huān yú.",
 "phǒm chɔ̂ɔp plaa khráp",
-"uḥibbu s-samak"
+"uḥibbu s-samak",
+"Я люблю рыбу."
 ],
 [
 "辛すぎます。",
@@ -1092,7 +1158,8 @@
 "ノム メウォヨ",
 "tài là le.",
 "phèt kəən pai khráp",
-"innahu ḥārr jiddan"
+"innahu ḥārr jiddan",
+"Слишком остро."
 ],
 [
 "パンと卵を食べます。",
@@ -1108,7 +1175,8 @@
 "ッパングァ タルギャルル モゴヨ",
 "wǒ chī miàn bāo hé jī dàn.",
 "phǒm kin khà nǒm pang kàp khài khráp",
-"ākulu l-khubz wa-l-bayḍ"
+"ākulu l-khubz wa-l-bayḍ",
+"Я ем хлеб и яйца."
 ],
 [
 "りんごとバナナを買います。",
@@ -1124,7 +1192,8 @@
 "サグァワ バナナルル サヨ",
 "wǒ mǎi píng guǒ hé xiāng jiāo.",
 "phǒm sʉ́ʉ ɛ̀ɛp pə́n kàp klûai khráp",
-"ashtarī t-tuffāḥ wa-l-mawz"
+"ashtarī t-tuffāḥ wa-l-mawz",
+"Я куплю яблоки и бананы."
 ],
 [
 "お茶を飲みますか？",
@@ -1140,7 +1209,8 @@
 "チャ マシルレヨ？",
 "nǐ yào hē chá ma?",
 "khun jà dʉ̀ʉm chaa mǎi khráp",
-"hal turīdu shāyan?"
+"hal turīdu shāyan?",
+"Хотите чаю?"
 ],
 [
 "お会計をお願いします。",
@@ -1156,7 +1226,8 @@
 "ケサネ ジュセヨ",
 "qǐng jié zhàng.",
 "chék bin dûai khráp",
-"al-ḥisāb min faḍlik"
+"al-ḥisāb min faḍlik",
+"Счёт, пожалуйста."
 ],
 [
 "ごちそうさまでした。",
@@ -1172,7 +1243,8 @@
 "チャル モゴッスムニダ",
 "wǒ chī bǎo le, xiè xie.",
 "khɔ̀ɔp khun sǎm ràp aa hǎan khráp",
-"shukran ʿalā ṭ-ṭaʿām"
+"shukran ʿalā ṭ-ṭaʿām",
+"Спасибо за еду."
 ]
 ]
 },
@@ -1193,7 +1265,8 @@
 "オルマエヨ？",
 "duō shǎo qián?",
 "raa khaa thâo rai khráp",
-"bi-kam hādhā?"
+"bi-kam hādhā?",
+"Сколько это стоит?"
 ],
 [
 "高すぎます。",
@@ -1209,7 +1282,8 @@
 "ノム ピッサヨ",
 "tài guì le.",
 "phɛɛng kəən pai khráp",
-"hādhā ghālin jiddan"
+"hādhā ghālin jiddan",
+"Слишком дорого."
 ],
 [
 "安くしてください。",
@@ -1225,7 +1299,8 @@
 "チョム ッカッカ ジュセヨ",
 "pián yi yì diǎn ba.",
 "lót raa khaa dâi mǎi khráp",
-"hal yumkin an tukhaffiḍa s-siʿr?"
+"hal yumkin an tukhaffiḍa s-siʿr?",
+"Можно подешевле?"
 ],
 [
 "これをください。",
@@ -1241,7 +1316,8 @@
 "イゴ ジュセヨ",
 "wǒ yào zhè ge.",
 "khɔ̌ɔ an níi khráp",
-"urīdu hādhā"
+"urīdu hādhā",
+"Я возьму это."
 ],
 [
 "見ているだけです。",
@@ -1257,7 +1333,8 @@
 "クニャン ポヌン ゴエヨ",
 "wǒ zhǐ shì kànkan.",
 "khɛ̂ɛ duu chə̌əi chə̌əi khráp",
-"anā atafarraju faqaṭ"
+"anā atafarraju faqaṭ",
+"Я просто смотрю."
 ],
 [
 "もっと大きいのはありますか？",
@@ -1273,7 +1350,8 @@
 "ト クン ゴ イッソヨ？",
 "yǒu dà yìdiǎn de ma?",
 "mii yài kwàa níi mǎi khráp",
-"hal ʿindak akbar?"
+"hal ʿindak akbar?",
+"У вас есть побольше?"
 ],
 [
 "赤いのがほしいです。",
@@ -1289,7 +1367,8 @@
 "ッパルガン ゴスル ウォネヨ",
 "wǒ xiǎng yào hóng sè de.",
 "phǒm yàak dâi sǐi dɛɛng khráp",
-"urīdu wāḥidan aḥmar"
+"urīdu wāḥidan aḥmar",
+"Я хочу красный."
 ],
 [
 "試着してもいいですか？",
@@ -1305,7 +1384,8 @@
 "イボ バド ドェヨ？",
 "wǒ kě yǐ shì chuān ma?",
 "lɔɔng sài dâi mǎi khráp",
-"hal yumkinunī tajribatuh?"
+"hal yumkinunī tajribatuh?",
+"Можно примерить?"
 ],
 [
 "カードで払えますか？",
@@ -1321,7 +1401,8 @@
 "カドゥロ ケサナル ス イッソヨ？",
 "kě yǐ shuā kǎ ma?",
 "jàai dûai bàt dâi mǎi khráp",
-"hal yumkinunī d-dafʿ bi-l-biṭāqa?"
+"hal yumkinunī d-dafʿ bi-l-biṭāqa?",
+"Можно заплатить картой?"
 ],
 [
 "現金で払います。",
@@ -1337,7 +1418,8 @@
 "ヒョングムロ ネルケヨ",
 "wǒ fù xiàn jīn.",
 "phǒm jàai ngən sòt khráp",
-"sa-adfaʿu naqdan"
+"sa-adfaʿu naqdan",
+"Я заплачу наличными."
 ],
 [
 "袋はいりません。",
@@ -1353,7 +1435,8 @@
 "ポントゥヌン ピリョ オプソヨ",
 "wǒ bú yào dài zi.",
 "mâi tɔ̂ɔng sài thǔng khráp",
-"lā aḥtāju kīsan"
+"lā aḥtāju kīsan",
+"Пакет не нужен."
 ],
 [
 "お店は何時に開きますか？",
@@ -1369,7 +1452,8 @@
 "カゲヌン ミョッ シエ ヨロヨ？",
 "shāng diàn jǐ diǎn kāi mén?",
 "ráan pə̀ət kìi moong khráp",
-"matā yaftaḥu l-maḥall?"
+"matā yaftaḥu l-maḥall?",
+"Во сколько открывается магазин?"
 ],
 [
 "この靴は小さいです。",
@@ -1385,7 +1469,8 @@
 "イ シンバルン チャガヨ",
 "zhè shuāng xié hěn xiǎo.",
 "rɔɔng tháao khûu níi lék khráp",
-"hādhā l-ḥidhāʾ ṣaghīr"
+"hādhā l-ḥidhāʾ ṣaghīr",
+"Эти туфли маленькие."
 ],
 [
 "おみやげを買いたいです。",
@@ -1401,7 +1486,8 @@
 "キニョムプムル サゴ シポヨ",
 "wǒ xiǎng mǎi jì niàn pǐn.",
 "phǒm yàak sʉ́ʉ khɔ̌ɔng fàak khráp",
-"urīdu shirāʾ hadāyā tidhkāriyya"
+"urīdu shirāʾ hadāyā tidhkāriyya",
+"Я хочу купить сувениры."
 ]
 ]
 },
@@ -1422,7 +1508,8 @@
 "ヨグン オディエヨ？",
 "chē zhàn zài nǎ lǐ?",
 "sà thǎa nii yùu thîi nǎi khráp",
-"ayna l-maḥaṭṭa?"
+"ayna l-maḥaṭṭa?",
+"Где вокзал?"
 ],
 [
 "トイレはどこですか？",
@@ -1438,7 +1525,8 @@
 "ファジャンシルン オディエヨ？",
 "cè suǒ zài nǎ lǐ?",
 "hɔ̂ɔng náam yùu thîi nǎi khráp",
-"ayna l-ḥammām?"
+"ayna l-ḥammām?",
+"Где туалет?"
 ],
 [
 "まっすぐ行ってください。",
@@ -1454,7 +1542,8 @@
 "ットクパロ カセヨ",
 "yì zhí zǒu.",
 "trong pai khráp",
-"imshi mustaqīman"
+"imshi mustaqīman",
+"Идите прямо."
 ],
 [
 "右に曲がってください。",
@@ -1470,7 +1559,8 @@
 "オルンッチョグロ トセヨ",
 "qǐng wǎng yòu guǎi.",
 "líao khwǎa khráp",
-"inʿaṭif yamīnan"
+"inʿaṭif yamīnan",
+"Поверните направо."
 ],
 [
 "左に曲がってください。",
@@ -1486,7 +1576,8 @@
 "ウェンッチョグロ トセヨ",
 "qǐng wǎng zuǒ guǎi.",
 "líao sáai khráp",
-"inʿaṭif yasāran"
+"inʿaṭif yasāran",
+"Поверните налево."
 ],
 [
 "近いですか？",
@@ -1502,7 +1593,8 @@
 "カッカウォヨ？",
 "jìn ma?",
 "klâi mǎi khráp",
-"hal huwa qarīb?"
+"hal huwa qarīb?",
+"Это близко?"
 ],
 [
 "遠いです。",
@@ -1518,7 +1610,8 @@
 "モロヨ",
 "hěn yuǎn.",
 "klai khráp",
-"innahu baʿīd"
+"innahu baʿīd",
+"Это далеко."
 ],
 [
 "歩いて十分です。",
@@ -1534,7 +1627,8 @@
 "コロソ シプ プニエヨ",
 "zǒu lù shí fēn zhōng.",
 "dəən sìp naa thii khráp",
-"ʿashr daqāʾiq mashyan"
+"ʿashr daqāʾiq mashyan",
+"Десять минут пешком."
 ],
 [
 "空港までお願いします。",
@@ -1550,7 +1644,8 @@
 "コンハンッカジ カ ジュセヨ",
 "qǐng qù jī chǎng.",
 "pai sà nǎam bin khráp",
-"ilā l-maṭār min faḍlik"
+"ilā l-maṭār min faḍlik",
+"В аэропорт, пожалуйста."
 ],
 [
 "切符を一枚ください。",
@@ -1566,7 +1661,8 @@
 "ピョ ハン ジャン ジュセヨ",
 "qǐng gěi wǒ yì zhāng piào.",
 "khɔ̌ɔ tǔa nʉ̀ng bai khráp",
-"tadhkira wāḥida min faḍlik"
+"tadhkira wāḥida min faḍlik",
+"Один билет, пожалуйста."
 ],
 [
 "このバスは駅に行きますか？",
@@ -1582,7 +1678,8 @@
 "イ ボスヌン ヨゲ カヨ？",
 "zhè liàng gōng jiāo chē qù chē zhàn ma?",
 "rót mee khan níi pai sà thǎa nii mǎi khráp",
-"hal tadhhabu hādhihi l-ḥāfila ilā l-maḥaṭṭa?"
+"hal tadhhabu hādhihi l-ḥāfila ilā l-maḥaṭṭa?",
+"Этот автобус идёт до вокзала?"
 ],
 [
 "次の電車は何時ですか？",
@@ -1598,7 +1695,8 @@
 "タウム キチャヌン ミョッ シエヨ？",
 "xià yì bān huǒ chē jǐ diǎn?",
 "rót fai khà buan tɔ̀ɔ pai ɔ̀ɔk kìi moong khráp",
-"matā l-qiṭār al-qādim?"
+"matā l-qiṭār al-qādim?",
+"Когда следующий поезд?"
 ],
 [
 "ここで降ります。",
@@ -1614,7 +1712,8 @@
 "ヨギソ ネリルケヨ",
 "wǒ zài zhè lǐ xià chē.",
 "phǒm long thîi nîi khráp",
-"sa-anzilu hunā"
+"sa-anzilu hunā",
+"Я выйду здесь."
 ],
 [
 "地図を持っています。",
@@ -1630,7 +1729,8 @@
 "チドガ イッソヨ",
 "wǒ yǒu dì tú.",
 "phǒm mii phɛ̌ɛn thîi khráp",
-"ʿindī kharīṭa"
+"ʿindī kharīṭa",
+"У меня есть карта."
 ],
 [
 "道に迷いました。",
@@ -1646,7 +1746,8 @@
 "キルル イロッソヨ",
 "wǒ mí lù le.",
 "phǒm lǒng thaang khráp",
-"anā tāʾih"
+"anā tāʾih",
+"Я заблудился."
 ]
 ]
 },
@@ -1667,7 +1768,8 @@
 "イェヤケッソヨ",
 "wǒ yǒu yù dìng.",
 "phǒm jɔɔng wái lɛ́ɛo khráp",
-"ʿindī ḥajz"
+"ʿindī ḥajz",
+"У меня бронь."
 ],
 [
 "一泊いくらですか？",
@@ -1683,7 +1785,8 @@
 "ハルッパメ オルマエヨ？",
 "yì wǎn duō shǎo qián?",
 "khʉʉn lá thâo rai khráp",
-"kam siʿr al-layla?"
+"kam siʿr al-layla?",
+"Сколько стоит одна ночь?"
 ],
 [
 "部屋の鍵をください。",
@@ -1699,7 +1802,8 @@
 "パン ヨルスェ ジュセヨ",
 "qǐng gěi wǒ fáng jiān yào shi.",
 "khɔ̌ɔ kun jɛɛ hɔ̂ɔng khráp",
-"miftāḥ al-ghurfa min faḍlik"
+"miftāḥ al-ghurfa min faḍlik",
+"Ключ от номера, пожалуйста."
 ],
 [
 "朝食は何時ですか？",
@@ -1715,7 +1819,8 @@
 "アチム シクサヌン ミョッ シエヨ？",
 "zǎo cān jǐ diǎn?",
 "aa hǎan cháao kìi moong khráp",
-"matā l-fuṭūr?"
+"matā l-fuṭūr?",
+"Во сколько завтрак?"
 ],
 [
 "Wi-Fiはありますか？",
@@ -1731,7 +1836,8 @@
 "ワイパイ イッソヨ？",
 "yǒu wú xiàn wǎng ma?",
 "mii wai fai mǎi khráp",
-"hal yūjad wāy fāy?"
+"hal yūjad wāy fāy?",
+"Здесь есть Wi-Fi?"
 ],
 [
 "お湯が出ません。",
@@ -1747,7 +1853,8 @@
 "ットゥゴウン ムリ アン ナワヨ",
 "méi yǒu rè shuǐ.",
 "mâi mii náam rɔ́ɔn khráp",
-"lā yūjad māʾ sākhin"
+"lā yūjad māʾ sākhin",
+"Нет горячей воды."
 ],
 [
 "チェックアウトします。",
@@ -1763,7 +1870,8 @@
 "チェクアウタルケヨ",
 "wǒ yào tuì fáng.",
 "phǒm jà chék áo khráp",
-"urīdu tasjīl al-mughādara"
+"urīdu tasjīl al-mughādara",
+"Я хочу выехать."
 ],
 [
 "荷物を預かってもらえますか？",
@@ -1779,7 +1887,8 @@
 "チムル マタ ジュシル ス イッソヨ？",
 "kě yǐ jì cún xíng lǐ ma?",
 "fàak krà pǎo dâi mǎi khráp",
-"hal yumkinuka ḥifẓ amtiʿatī?"
+"hal yumkinuka ḥifẓ amtiʿatī?",
+"Можно оставить багаж?"
 ],
 [
 "パスポートはこれです。",
@@ -1795,7 +1904,8 @@
 "ヨックォン ヨギ イッソヨ",
 "zhè shì wǒ de hù zhào.",
 "nîi khʉʉ phâat sà pɔ̀ɔt khɔ̌ɔng phǒm khráp",
-"hādhā jawāz safarī"
+"hādhā jawāz safarī",
+"Вот мой паспорт."
 ],
 [
 "観光で来ました。",
@@ -1811,7 +1921,8 @@
 "クァングァンハロ ワッソヨ",
 "wǒ lái lǚ yóu.",
 "phǒm maa thîao khráp",
-"jiʾtu li-s-siyāḥa"
+"jiʾtu li-s-siyāḥa",
+"Я здесь как турист."
 ],
 [
 "一週間滞在します。",
@@ -1827,7 +1938,8 @@
 "イルチュイル トンアン モムルロヨ",
 "wǒ dài yí gè xīng qī.",
 "phǒm jà yùu nʉ̀ng sàp daa khráp",
-"sa-abqā usbūʿan"
+"sa-abqā usbūʿan",
+"Я пробуду неделю."
 ],
 [
 "写真を撮ってもいいですか？",
@@ -1843,7 +1955,8 @@
 "サジン ッチゴド ドェヨ？",
 "kě yǐ pāi zhào ma?",
 "thàai rûup dâi mǎi khráp",
-"hal yumkinunī iltiqāṭ ṣūra?"
+"hal yumkinunī iltiqāṭ ṣūra?",
+"Можно сфотографировать?"
 ],
 [
 "博物館は何時に閉まりますか？",
@@ -1859,7 +1972,8 @@
 "パンムルグァヌン ミョッ シエ タダヨ？",
 "bó wù guǎn jǐ diǎn guān mén?",
 "phí phít thá phan pìt kìi moong khráp",
-"matā yughliqu l-matḥaf?"
+"matā yughliqu l-matḥaf?",
+"Во сколько закрывается музей?"
 ],
 [
 "海に行きたいです。",
@@ -1875,7 +1989,8 @@
 "パダエ カゴ シポヨ",
 "wǒ xiǎng qù hǎi biān.",
 "phǒm yàak pai thá lee khráp",
-"urīdu an adhhaba ilā l-baḥr"
+"urīdu an adhhaba ilā l-baḥr",
+"Я хочу на море."
 ]
 ]
 },
@@ -1896,7 +2011,8 @@
 "オヌルン ナルッシガ チョアヨ",
 "jīn tiān tiān qì hěn hǎo.",
 "wan níi aa kàat dii khráp",
-"aṭ-ṭaqs jamīl al-yawm"
+"aṭ-ṭaqs jamīl al-yawm",
+"Сегодня хорошая погода."
 ],
 [
 "暑いです。",
@@ -1912,7 +2028,8 @@
 "トウォヨ",
 "hěn rè.",
 "rɔ́ɔn khráp",
-"al-jaww ḥārr"
+"al-jaww ḥārr",
+"Жарко."
 ],
 [
 "寒いです。",
@@ -1928,7 +2045,8 @@
 "チュウォヨ",
 "hěn lěng.",
 "nǎao khráp",
-"al-jaww bārid"
+"al-jaww bārid",
+"Холодно."
 ],
 [
 "雨が降っています。",
@@ -1944,7 +2062,8 @@
 "ピガ ワヨ",
 "zài xià yǔ.",
 "fǒn tòk khráp",
-"innahā tumṭir"
+"innahā tumṭir",
+"Идёт дождь."
 ],
 [
 "雪が降っています。",
@@ -1960,7 +2079,8 @@
 "ヌニ ワヨ",
 "zài xià xuě.",
 "hì má tòk khráp",
-"innahā tuthlij"
+"innahā tuthlij",
+"Идёт снег."
 ],
 [
 "風が強いです。",
@@ -1976,7 +2096,8 @@
 "パラミ セヨ",
 "fēng hěn dà.",
 "lom rɛɛng khráp",
-"ar-riyāḥ qawiyya"
+"ar-riyāḥ qawiyya",
+"Сильный ветер."
 ],
 [
 "明日は晴れです。",
@@ -1992,7 +2113,8 @@
 "ネイルン マルガヨ",
 "míng tiān shì qíng tiān.",
 "phrûng níi aa kàat jɛ̀ɛm sǎi khráp",
-"ghadan sa-yakūnu l-jaww mushmisan"
+"ghadan sa-yakūnu l-jaww mushmisan",
+"Завтра будет солнечно."
 ],
 [
 "傘を持っていますか？",
@@ -2008,7 +2130,8 @@
 "ウサン イッソヨ？",
 "nǐ yǒu sǎn ma?",
 "khun mii rôm mǎi khráp",
-"hal ʿindak miẓalla?"
+"hal ʿindak miẓalla?",
+"У вас есть зонт?"
 ],
 [
 "春が好きです。",
@@ -2024,7 +2147,8 @@
 "ポムル チョアヘヨ",
 "wǒ xǐ huān chūn tiān.",
 "phǒm chɔ̂ɔp rʉ́ duu bai máai phlì khráp",
-"uḥibbu r-rabīʿ"
+"uḥibbu r-rabīʿ",
+"Я люблю весну."
 ],
 [
 "夏は海で泳ぎます。",
@@ -2040,7 +2164,8 @@
 "ヨルメヌン パダエソ スヨンヘヨ",
 "xià tiān wǒ zài hǎi lǐ yóu yǒng.",
 "rʉ́ duu rɔ́ɔn phǒm wâai náam nai thá lee khráp",
-"fī ṣ-ṣayf asbaḥu fī l-baḥr"
+"fī ṣ-ṣayf asbaḥu fī l-baḥr",
+"Летом я плаваю в море."
 ],
 [
 "秋は涼しいです。",
@@ -2056,7 +2181,8 @@
 "カウルン シウォネヨ",
 "qiū tiān hěn liáng kuài.",
 "rʉ́ duu bai máai rûang aa kàat yen sà baai khráp",
-"al-kharīf muʿtadil"
+"al-kharīf muʿtadil",
+"Осенью прохладно."
 ],
 [
 "冬は長いです。",
@@ -2072,7 +2198,8 @@
 "キョウルン キロヨ",
 "dōng tiān hěn cháng.",
 "rʉ́ duu nǎao yaao naan khráp",
-"ash-shitāʾ ṭawīl"
+"ash-shitāʾ ṭawīl",
+"Зима длинная."
 ]
 ]
 },
@@ -2093,7 +2220,8 @@
 "モミ アン ジョアヨ",
 "wǒ bù shū fú.",
 "phǒm rúu sʉ̀k mâi sà baai khráp",
-"ashʿuru bi-t-taʿab"
+"ashʿuru bi-t-taʿab",
+"Мне плохо."
 ],
 [
 "頭が痛いです。",
@@ -2109,7 +2237,8 @@
 "モリガ アパヨ",
 "wǒ tóu téng.",
 "phǒm pùat hǔa khráp",
-"ʿindī ṣudāʿ"
+"ʿindī ṣudāʿ",
+"У меня болит голова."
 ],
 [
 "お腹が痛いです。",
@@ -2125,7 +2254,8 @@
 "ペガ アパヨ",
 "wǒ dùzi téng.",
 "phǒm pùat thɔ́ɔng khráp",
-"baṭnī yuʾlimunī"
+"baṭnī yuʾlimunī",
+"У меня болит живот."
 ],
 [
 "熱があります。",
@@ -2141,7 +2271,8 @@
 "ヨリ イッソヨ",
 "wǒ fā shāo le.",
 "phǒm mii khâi khráp",
-"ʿindī ḥummā"
+"ʿindī ḥummā",
+"У меня температура."
 ],
 [
 "病院はどこですか？",
@@ -2157,7 +2288,8 @@
 "ピョンウォヌン オディエヨ？",
 "yī yuàn zài nǎ lǐ?",
 "roong phá yaa baan yùu thîi nǎi khráp",
-"ayna l-mustashfā?"
+"ayna l-mustashfā?",
+"Где больница?"
 ],
 [
 "薬局はありますか？",
@@ -2173,7 +2305,8 @@
 "ヤックク イッソヨ？",
 "yǒu yào diàn ma?",
 "mii ráan khǎai yaa mǎi khráp",
-"hal tūjad ṣaydaliyya?"
+"hal tūjad ṣaydaliyya?",
+"Здесь есть аптека?"
 ],
 [
 "医者を呼んでください。",
@@ -2189,7 +2322,8 @@
 "ウィサルル プルロ ジュセヨ",
 "qǐng jiào yī shēng.",
 "kà rú naa rîak mɔ̌ɔ khráp",
-"ittaṣil bi-ṭabīb min faḍlik"
+"ittaṣil bi-ṭabīb min faḍlik",
+"Вызовите врача, пожалуйста."
 ],
 [
 "助けて！",
@@ -2205,7 +2339,8 @@
 "トワジュセヨ！",
 "jiù mìng!",
 "chûai dûai khráp",
-"an-najda!"
+"an-najda!",
+"Помогите!"
 ],
 [
 "警察を呼んでください。",
@@ -2221,7 +2356,8 @@
 "キョンチャルル プルロ ジュセヨ",
 "qǐng jiào jǐng chá.",
 "kà rú naa rîak tam rùat khráp",
-"ittaṣil bi-sh-shurṭa min faḍlik"
+"ittaṣil bi-sh-shurṭa min faḍlik",
+"Вызовите полицию, пожалуйста."
 ],
 [
 "財布をなくしました。",
@@ -2237,7 +2373,8 @@
 "チガブル イロボリョッソヨ",
 "wǒ de qián bāo diū le.",
 "phǒm tham krà pǎo ngən hǎai khráp",
-"faqadtu miḥfaẓatī"
+"faqadtu miḥfaẓatī",
+"Я потерял кошелёк."
 ],
 [
 "疲れました。",
@@ -2253,7 +2390,8 @@
 "ピゴネヨ",
 "wǒ lèi le.",
 "phǒm nʉ̀ai khráp",
-"anā mutʿab"
+"anā mutʿab",
+"Я устал."
 ],
 [
 "眠いです。",
@@ -2269,7 +2407,8 @@
 "チョルリョヨ",
 "wǒ kùn le.",
 "phǒm ngûang khráp",
-"anā naʿsān"
+"anā naʿsān",
+"Я хочу спать."
 ],
 [
 "大丈夫です。",
@@ -2285,7 +2424,8 @@
 "ケンチャナヨ",
 "méi guān xì.",
 "mâi pen rai khráp",
-"anā bi-khayr"
+"anā bi-khayr",
+"Всё в порядке."
 ]
 ]
 },
@@ -2306,7 +2446,8 @@
 "チョヌン メイル アチム コピルル マショヨ",
 "wǒ měi tiān zǎo shàng hē kā fēi.",
 "phǒm dʉ̀ʉm kaa fɛɛ thúk cháao khráp",
-"ashrabu l-qahwa kull ṣabāḥ"
+"ashrabu l-qahwa kull ṣabāḥ",
+"Я пью кофе каждое утро."
 ],
 [
 "本を読みます。",
@@ -2322,7 +2463,8 @@
 "チェグル イルゴヨ",
 "wǒ kàn shū.",
 "phǒm àan nǎng sʉ̌ʉ khráp",
-"aqraʾu kitāban"
+"aqraʾu kitāban",
+"Я читаю книгу."
 ],
 [
 "手紙を書きます。",
@@ -2338,7 +2480,8 @@
 "ピョンジルル ッソヨ",
 "wǒ xiě xìn.",
 "phǒm khǐan jòt mǎai khráp",
-"aktubu risāla"
+"aktubu risāla",
+"Я пишу письмо."
 ],
 [
 "音楽を聞きます。",
@@ -2354,7 +2497,8 @@
 "ウマグル トゥロヨ",
 "wǒ tīng yīn yuè.",
 "phǒm fang phleeng khráp",
-"astamiʿu ilā l-mūsīqā"
+"astamiʿu ilā l-mūsīqā",
+"Я слушаю музыку."
 ],
 [
 "テレビを見ます。",
@@ -2370,7 +2514,8 @@
 "テルレビジョヌル ポァヨ",
 "wǒ kàn diàn shì.",
 "phǒm duu thii wii khráp",
-"ushāhidu t-tilfāz"
+"ushāhidu t-tilfāz",
+"Я смотрю телевизор."
 ],
 [
 "電車で会社に行きます。",
@@ -2386,7 +2531,8 @@
 "チョンチョルロ フェサエ カヨ",
 "wǒ zuò diàn chē qù gōng sī.",
 "phǒm nâng rót fai pai tham ngaan khráp",
-"adhhabu ilā l-ʿamal bi-l-qiṭār"
+"adhhabu ilā l-ʿamal bi-l-qiṭār",
+"Я езжу на работу на поезде."
 ],
 [
 "家に帰ります。",
@@ -2402,7 +2548,8 @@
 "チベ カヨ",
 "wǒ huí jiā.",
 "phǒm klàp bâan khráp",
-"aʿūdu ilā l-bayt"
+"aʿūdu ilā l-bayt",
+"Я иду домой."
 ],
 [
 "料理を作ります。",
@@ -2418,7 +2565,8 @@
 "ヨリルル ヘヨ",
 "wǒ zuò fàn.",
 "phǒm tham aa hǎan khráp",
-"aṭbukh"
+"aṭbukh",
+"Я готовлю."
 ],
 [
 "友だちに会います。",
@@ -2434,7 +2582,8 @@
 "チングルル マンナヨ",
 "wǒ jiàn péng yǒu.",
 "phǒm jəə phʉ̂an khráp",
-"altaqī bi-ṣadīq"
+"altaqī bi-ṣadīq",
+"Я встречаюсь с другом."
 ],
 [
 "公園を散歩します。",
@@ -2450,7 +2599,8 @@
 "コンウォヌル サンチェケヨ",
 "wǒ zài gōng yuán sàn bù.",
 "phǒm dəən lên nai sǔan khráp",
-"atamashshā fī l-ḥadīqa"
+"atamashshā fī l-ḥadīqa",
+"Я гуляю в парке."
 ],
 [
 "シャワーを浴びます。",
@@ -2466,7 +2616,8 @@
 "シャウォルル ヘヨ",
 "wǒ xǐ zǎo.",
 "phǒm àap náam khráp",
-"astaḥimm"
+"astaḥimm",
+"Я принимаю душ."
 ],
 [
 "部屋を掃除します。",
@@ -2482,7 +2633,8 @@
 "パンウル チョンソヘヨ",
 "wǒ dǎ sǎo fáng jiān.",
 "phǒm tham khwaam sà àat hɔ̂ɔng khráp",
-"unaẓẓifu ghurfatī"
+"unaẓẓifu ghurfatī",
+"Я убираю комнату."
 ],
 [
 "日本語を教えます。",
@@ -2498,7 +2650,8 @@
 "イルボノルル カルチョヨ",
 "wǒ jiào rì yǔ.",
 "phǒm sɔ̌ɔn phaa sǎa yîi pùn khráp",
-"udarrisu l-lugha l-yābāniyya"
+"udarrisu l-lugha l-yābāniyya",
+"Я преподаю японский язык."
 ],
 [
 "写真を撮るのが好きです。",
@@ -2514,7 +2667,8 @@
 "サジン ッチンヌン ゴスル チョアヘヨ",
 "wǒ xǐ huān pāi zhào.",
 "phǒm chɔ̂ɔp thàai rûup khráp",
-"uḥibbu t-taṣwīr"
+"uḥibbu t-taṣwīr",
+"Я люблю фотографировать."
 ],
 [
 "来年、旅行したいです。",
@@ -2530,7 +2684,8 @@
 "ネニョネ ヨヘンハゴ シポヨ",
 "míng nián wǒ xiǎng qù lǚ xíng.",
 "pii nâa phǒm yàak pai thîao khráp",
-"urīdu an usāfira fī l-ʿām al-qādim"
+"urīdu an usāfira fī l-ʿām al-qādim",
+"В следующем году я хочу путешествовать."
 ]
 ]
 },
@@ -2551,7 +2706,8 @@
 "イ チェグン チェミイッソヨ",
 "zhè běn shū hěn yǒu yì si.",
 "nǎng sʉ̌ʉ lêm níi nâa sǒn jai khráp",
-"hādhā l-kitāb mumtiʿ"
+"hādhā l-kitāb mumtiʿ",
+"Эта книга интересная."
 ],
 [
 "その鞄は重いです。",
@@ -2567,7 +2723,8 @@
 "ク カバンウン ムゴウォヨ",
 "nà ge bāo hěn zhòng.",
 "krà pǎo bai nán nàk khráp",
-"tilka l-ḥaqība thaqīla"
+"tilka l-ḥaqība thaqīla",
+"Та сумка тяжёлая."
 ],
 [
 "私の車は古いです。",
@@ -2583,7 +2740,8 @@
 "チェ チャヌン オレドェッソヨ",
 "wǒ de chē hěn jiù.",
 "rót khɔ̌ɔng phǒm kào khráp",
-"sayyāratī qadīma"
+"sayyāratī qadīma",
+"Моя машина старая."
 ],
 [
 "新しい携帯電話を買いました。",
@@ -2599,7 +2757,8 @@
 "セ ヒュデポヌル サッソヨ",
 "wǒ mǎi le xīn shǒu jī.",
 "phǒm sʉ́ʉ thoo rá sàp mài khráp",
-"ishtaraytu hātifan jadīdan"
+"ishtaraytu hātifan jadīdan",
+"Я купил новый телефон."
 ],
 [
 "この部屋は広いです。",
@@ -2615,7 +2774,8 @@
 "イ バンウン ノルボヨ",
 "zhè ge fáng jiān hěn dà.",
 "hɔ̂ɔng níi kwâang khráp",
-"hādhihi l-ghurfa wāsiʿa"
+"hādhihi l-ghurfa wāsiʿa",
+"Эта комната просторная."
 ],
 [
 "その店は小さいです。",
@@ -2631,7 +2791,8 @@
 "ク カゲヌン チャガヨ",
 "nà jiā diàn hěn xiǎo.",
 "ráan nán lék khráp",
-"dhālika l-maḥall ṣaghīr"
+"dhālika l-maḥall ṣaghīr",
+"Тот магазин маленький."
 ],
 [
 "空が青いです。",
@@ -2647,7 +2808,8 @@
 "ハヌリ パレヨ",
 "tiān hěn lán.",
 "thɔ́ɔng fáa sǐi fáa khráp",
-"as-samāʾ zarqāʾ"
+"as-samāʾ zarqāʾ",
+"Небо голубое."
 ],
 [
 "花がきれいです。",
@@ -2663,7 +2825,8 @@
 "ッコチ イェッポヨ",
 "huā hěn piào liàng.",
 "dɔ̀ɔk máai sǔai khráp",
-"az-zuhūr jamīla"
+"az-zuhūr jamīla",
+"Цветы красивые."
 ],
 [
 "この町は静かです。",
@@ -2679,7 +2842,8 @@
 "イ ドンネヌン チョヨンヘヨ",
 "zhè ge chéng shì hěn ān jìng.",
 "mʉang níi ngîap khráp",
-"hādhihi l-madīna hādiʾa"
+"hādhihi l-madīna hādiʾa",
+"Этот город тихий."
 ],
 [
 "日本語は難しいです。",
@@ -2695,7 +2859,8 @@
 "イルボノヌン オリョウォヨ",
 "rì yǔ hěn nán.",
 "phaa sǎa yîi pùn yâak khráp",
-"al-lugha l-yābāniyya ṣaʿba"
+"al-lugha l-yābāniyya ṣaʿba",
+"Японский язык трудный."
 ],
 [
 "これは簡単です。",
@@ -2711,7 +2876,8 @@
 "イゴン シウォヨ",
 "zhè ge hěn jiǎn dān.",
 "an níi ngâai khráp",
-"hādhā sahl"
+"hādhā sahl",
+"Это легко."
 ],
 [
 "駅はとても大きいです。",
@@ -2727,7 +2893,8 @@
 "ヨグン アジュ コヨ",
 "chē zhàn hěn dà.",
 "sà thǎa nii yài mâak khráp",
-"al-maḥaṭṭa kabīra jiddan"
+"al-maḥaṭṭa kabīra jiddan",
+"Вокзал очень большой."
 ],
 [
 "彼はとても親切です。",
@@ -2743,7 +2910,8 @@
 "クヌン アジュ チンジョレヨ",
 "tā hěn qīn qiè.",
 "khǎo jai dii mâak khráp",
-"huwa laṭīf jiddan"
+"huwa laṭīf jiddan",
+"Он очень добрый."
 ],
 [
 "彼女は背が高いです。",
@@ -2759,7 +2927,8 @@
 "クニョヌン キガ コヨ",
 "tā gè zi hěn gāo.",
 "thəə tua sǔung khráp",
-"hiya ṭawīla"
+"hiya ṭawīla",
+"Она высокая."
 ]
 ]
 },
@@ -2780,7 +2949,8 @@
 "オディエ サラヨ？",
 "nǐ zhù zài nǎ lǐ?",
 "khun aa sǎi yùu thîi nǎi khráp",
-"ayna taskun?"
+"ayna taskun?",
+"Где вы живёте?"
 ],
 [
 "何をしていますか？",
@@ -2796,7 +2966,8 @@
 "ムォ ハゴ イッソヨ？",
 "nǐ zài zuò shén me?",
 "khun kam lang tham à rai khráp",
-"mādhā tafʿal?"
+"mādhā tafʿal?",
+"Что вы делаете?"
 ],
 [
 "いつ来ますか？",
@@ -2812,7 +2983,8 @@
 "オンジェ ワヨ？",
 "nǐ shén me shí hòu lái?",
 "khun jà maa mʉ̂a rai khráp",
-"matā sa-taʾtī?"
+"matā sa-taʾtī?",
+"Когда вы придёте?"
 ],
 [
 "なぜですか？",
@@ -2828,7 +3000,8 @@
 "ウェヨ？",
 "wèi shén me?",
 "tham mai khráp",
-"limādhā?"
+"limādhā?",
+"Почему?"
 ],
 [
 "誰ですか？",
@@ -2844,7 +3017,8 @@
 "ヌグエヨ？",
 "shì shuí?",
 "khrai khráp",
-"man hādhā?"
+"man hādhā?",
+"Кто это?"
 ],
 [
 "どれがいいですか？",
@@ -2860,7 +3034,8 @@
 "オヌ ゴシ チョアヨ？",
 "nǎ ge hǎo?",
 "an nǎi dii khráp",
-"ayyuhumā afḍal?"
+"ayyuhumā afḍal?",
+"Какой лучше?"
 ],
 [
 "一緒に行きましょう。",
@@ -2876,7 +3051,8 @@
 "カチ カヨ",
 "wǒ men yì qǐ qù ba.",
 "pai dûai kan thə̀ khráp",
-"li-nadhhab maʿan"
+"li-nadhhab maʿan",
+"Пойдёмте вместе."
 ],
 [
 "いいですね。",
@@ -2892,7 +3068,8 @@
 "チョンネヨ",
 "hǎo a.",
 "dii ləəi khráp",
-"fikra jayyida"
+"fikra jayyida",
+"Хорошая идея."
 ],
 [
 "ちょっと待ってください。",
@@ -2908,7 +3085,8 @@
 "チャムッカンマン キダリョ ジュセヨ",
 "qǐng děng yí xià.",
 "rɔɔ sàk khrûu khráp",
-"laḥẓa min faḍlik"
+"laḥẓa min faḍlik",
+"Подождите минутку, пожалуйста."
 ],
 [
 "手伝ってくれますか？",
@@ -2924,7 +3102,8 @@
 "トワジュル ス イッソヨ？",
 "nǐ néng bāng wǒ ma?",
 "chûai phǒm dâi mǎi khráp",
-"hal yumkinuka musāʿadatī?"
+"hal yumkinuka musāʿadatī?",
+"Вы можете мне помочь?"
 ],
 [
 "電話番号を教えてください。",
@@ -2940,7 +3119,8 @@
 "チョナボノルル アルリョ ジュセヨ",
 "qǐng gào sù wǒ nǐ de diàn huà hào mǎ.",
 "khɔ̌ɔ bəə thoo rá sàp nɔ̀ɔi khráp",
-"mā raqm hātifik?"
+"mā raqm hātifik?",
+"Какой у вас номер телефона?"
 ],
 [
 "日本に来たことがありますか？",
@@ -2956,7 +3136,8 @@
 "イルボネ カ ボン ジョク イッソヨ？",
 "nǐ qù guò rì běn ma?",
 "khun khəəi pai yîi pùn mǎi khráp",
-"hal zurta l-yābān min qabl?"
+"hal zurta l-yābān min qabl?",
+"Вы когда-нибудь были в Японии?"
 ],
 [
 "何が好きですか？",
@@ -2972,7 +3153,8 @@
 "ムォル チョアヘヨ？",
 "nǐ xǐ huān shén me?",
 "khun chɔ̂ɔp à rai khráp",
-"mādhā tuḥibb?"
+"mādhā tuḥibb?",
+"Что вам нравится?"
 ],
 [
 "それは本当ですか？",
@@ -2988,7 +3170,8 @@
 "チョンマリエヨ？",
 "zhēn de ma?",
 "jing rə̌ə khráp",
-"hal hādhā ṣaḥīḥ?"
+"hal hādhā ṣaḥīḥ?",
+"Это правда?"
 ],
 [
 "楽しかったです。",
@@ -3004,7 +3187,8 @@
 "チュルゴウォッソヨ",
 "wǒ wán de hěn kāi xīn.",
 "sà nùk mâak khráp",
-"istamtaʿtu kathīran"
+"istamtaʿtu kathīran",
+"Было очень весело."
 ],
 [
 "また会いましょう。",
@@ -3020,7 +3204,8 @@
 "ット マンナヨ",
 "xià cì jiàn.",
 "lɛ́ɛo jəə kan mài khráp",
-"li-naltaqi marra ukhrā"
+"li-naltaqi marra ukhrā",
+"До встречи."
 ]
 ]
 }
