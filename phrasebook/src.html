@@ -34,7 +34,7 @@ header .lang::-webkit-scrollbar{display:none}
 #bot .meta{color:var(--mute);opacity:1}
 #ja{font-size:clamp(26px,6.4vw,46px);font-weight:700;line-height:1.3;text-wrap:balance;max-width:22em}
 #fl{font-size:clamp(26px,6.4vw,46px);font-weight:500;line-height:1.3;text-wrap:balance;max-width:22em;transition:opacity .25s,transform .25s}
-#fl.hide{opacity:0;transform:translateY(8px)}
+#fl.hide{opacity:0;transform:translateY(8px);transition:none}
 #fl[lang=th]{font-family:"Noto Sans Thai",Thonburi,Tahoma,sans-serif}
 #fl[lang=ar]{font-family:"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif;font-size:clamp(30px,7vw,50px)}
 #fl[lang=zh]{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
@@ -154,7 +154,7 @@ function render(){
   $('pos').textContent=`${S.idx+1} / ${deck.length}`;
   $('bar').style.width=((S.idx+1)/deck.length*100)+'%';
   $('ja').textContent=d.s[0];
-  const fl=$('fl');fl.textContent=d.s[l.i];fl.lang=l.k;fl.dir=l.k==='ar'?'rtl':'ltr';
+  const fl=$('fl');fl.textContent=phase===0?'':d.s[l.i];fl.lang=l.k;fl.dir=l.k==='ar'?'rtl':'ltr';
   fl.classList.toggle('hide',phase===0);
   $('lname').textContent=l.n;
   $('say').hidden=phase===0;
