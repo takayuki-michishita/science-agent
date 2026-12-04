@@ -144,9 +144,9 @@ const L=()=>LANGS.find(l=>l.k===S.lang)||LANGS[0];
 
 let voices=[];
 function loadVoices(){let v=[];try{v=speechSynthesis.getVoices()||[]}catch(e){}if(v.length!==voices.length){voices=v;info()}}
-if('speechSynthesis'in window){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){speechSynthesis.onvoiceschanged=loadVoices}
+function initVoices(){if('speechSynthesis'in window){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){speechSynthesis.onvoiceschanged=loadVoices}
   let n=0;const t=setInterval(()=>{loadVoices();if(++n>20)clearInterval(t)},500);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadVoices()});}
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadVoices()});}}
 const BAD=/compact|espeak|eloquence|albert|bad news|bahh|bells|boing|bubbles|cellos|wobble|zarvox|jester|organ|superstar|trinoids|whisper|good news|fred|junior|ralph|kathy|grandma|grandpa|rocko|shelley|sandy|reed|flo|eddy/i;
 function score(v,tag){let s=0;const n=v.name;
   if(/premium/i.test(n))s+=120;if(/enhanced|拡張/i.test(n))s+=100;if(/natural|neural|online/i.test(n))s+=110;
@@ -231,7 +231,7 @@ document.addEventListener('keydown',e=>{if($('sheet').classList.contains('open')
   if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' '||e.key==='Enter'){e.preventDefault();fwd()}
   else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();back()}});
 
-build();langChips();render();
+build();langChips();render();initVoices();
 }
 </script>
 </body>
