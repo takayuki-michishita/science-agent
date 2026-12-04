@@ -34,6 +34,9 @@ header .lang::-webkit-scrollbar{display:none}
 #bot .meta{color:var(--mute);opacity:1}
 #ja{font-size:clamp(26px,6.4vw,46px);font-weight:700;line-height:1.3;text-wrap:balance;max-width:22em}
 #fl{font-size:clamp(26px,6.4vw,46px);font-weight:500;line-height:1.3;text-wrap:balance;max-width:22em;transition:opacity .25s,transform .25s}
+#rd{margin-top:10px;font-size:clamp(17px,3.6vw,24px);color:var(--mute);line-height:1.4;max-width:30em;text-wrap:balance;font-family:system-ui,sans-serif}
+#tl{margin-top:8px;font-size:13px;color:var(--mute);opacity:.8}
+#rd.hide,#tl.hide{display:none}
 #fl.hide{opacity:0;transform:translateY(8px);transition:none}
 #fl[lang=th]{font-family:"Noto Sans Thai",Thonburi,Tahoma,sans-serif}
 #fl[lang=ar]{font-family:"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif;font-size:clamp(30px,7vw,50px)}
@@ -79,6 +82,8 @@ small.n{color:var(--mute);font-size:13px}
   <section class="half" id="bot" aria-label="下半分：進む">
     <div class="meta"><span id="lname"></span><span></span></div>
     <div id="fl" class="hide"></div>
+    <div id="rd" class="hide"></div>
+    <div id="tl" class="hide">a 中 · à 低 · â 下降 ↘ · á 高 · ǎ 上昇 ↗</div>
     <div id="warn"></div>
     <div class="hint" id="bhint">下をタップで答えを表示</div>
     <button id="say" hidden aria-label="もう一度発音">▶︎</button>
@@ -101,6 +106,7 @@ small.n{color:var(--mute);font-size:13px}
     <div class="opts">
       <button class="opt" id="rep">2回読む</button>
       <button class="opt" id="jaSpeak">日本語も読む</button>
+      <button class="opt" id="readT">読み方を表示</button>
       <button class="opt" id="restart">最初から</button>
     </div>
     <h3 id="vh">声</h3>
@@ -121,13 +127,13 @@ small.n{color:var(--mute);font-size:13px}
 const DATA = /*DATA*/;
 const LANGS=[
  {k:'en',i:1,n:'英語',v:'en-US'},{k:'de',i:2,n:'ドイツ語',v:'de-DE'},{k:'fr',i:3,n:'フランス語',v:'fr-FR'},
- {k:'es',i:4,n:'スペイン語',v:'es-ES'},{k:'it',i:5,n:'イタリア語',v:'it-IT'},{k:'ko',i:6,n:'韓国語',v:'ko-KR'},
- {k:'zh',i:7,n:'中国語',v:'zh-CN'},{k:'th',i:8,n:'タイ語',v:'th-TH'},{k:'ar',i:9,n:'アラビア語',v:'ar-SA'}];
+ {k:'es',i:4,n:'スペイン語',v:'es-ES'},{k:'it',i:5,n:'イタリア語',v:'it-IT'},{k:'ko',i:6,r:10,n:'韓国語',v:'ko-KR'},
+ {k:'zh',i:7,r:11,n:'中国語',v:'zh-CN'},{k:'th',i:8,r:12,n:'タイ語',v:'th-TH'},{k:'ar',i:9,r:13,n:'アラビア語',v:'ar-SA'}];
 const $=id=>document.getElementById(id);
 const store={get(k,d){try{const v=localStorage.getItem('pb.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
  set(k,v){try{localStorage.setItem('pb.'+k,JSON.stringify(v))}catch(e){}}};
 let S={lang:store.get('lang','en'),cat:store.get('cat',-1),order:store.get('order','seq'),rate:store.get('rate',0.9),
- rep:store.get('rep',false),jaSpeak:store.get('jaSpeak',false),idx:store.get('idx',0),seed:store.get('seed',1)};
+ rep:store.get('rep',false),jaSpeak:store.get('jaSpeak',false),read:store.get('read',true),idx:store.get('idx',0),seed:store.get('seed',1)};
 let deck=[],phase=0;
 
 function rng(seed){return()=>{seed=(seed*16807)%2147483647;return seed/2147483647}}
@@ -145,7 +151,7 @@ const BAD=/compact|espeak|eloquence|albert|bad news|bahh|bells|boing|bubbles|cel
 function score(v,tag){let s=0;const n=v.name;
   if(/premium/i.test(n))s+=120;if(/enhanced|拡張/i.test(n))s+=100;if(/natural|neural|online/i.test(n))s+=110;
   if(/google/i.test(n))s+=80;if(/siri/i.test(n))s+=90;if(BAD.test(n))s-=200;
-  if(v.lang.replace('_','-')===tag)s+=10;if(v.default)s+=1;return s}
+  if(v.lang.replace('_','-')===tag)s+=10;if(tag==='th-TH'&&/niwat|male|ชาย/i.test(n)&&!/female/i.test(n))s+=60;if(v.default)s+=1;return s}
 function cands(tag){const p=tag.slice(0,2).toLowerCase();return voices.filter(v=>v.lang.toLowerCase().startsWith(p)).sort((a,b)=>score(b,tag)-score(a,tag))}
 function pick(tag){const c=cands(tag);if(!c.length)return null;const saved=store.get('voice.'+tag,null);return c.find(v=>v.voiceURI===saved)||c[0]}
 function info(){
@@ -175,6 +181,7 @@ function render(){
   $('ja').textContent=d.s[0];
   const fl=$('fl');fl.textContent=phase===0?'':d.s[l.i];fl.lang=l.k;fl.dir=l.k==='ar'?'rtl':'ltr';
   fl.classList.toggle('hide',phase===0);
+  const rd=$('rd'),show=phase===1&&S.read&&l.r;rd.textContent=show?d.s[l.r]:'';rd.dir='ltr';rd.classList.toggle('hide',!show);$('tl').classList.toggle('hide',!(show&&l.k==='th'));
   $('lname').textContent=l.n;
   $('say').hidden=phase===0;
   $('bhint').textContent=phase===0?'下をタップで答えを表示':'下をタップで次へ';
@@ -198,7 +205,7 @@ function sheetUI(){
    .concat(DATA.map((c,i)=>`<button class="opt" data-c="${i}" aria-pressed="${S.cat===i}">${c.c} (${c.s.length})</button>`)).join('');
   document.querySelectorAll('#order .opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.order));
   $('rate').value=S.rate;$('rateV').textContent='×'+(+S.rate).toFixed(1);
-  $('rep').setAttribute('aria-pressed',S.rep);$('jaSpeak').setAttribute('aria-pressed',S.jaSpeak);
+  $('rep').setAttribute('aria-pressed',S.rep);$('jaSpeak').setAttribute('aria-pressed',S.jaSpeak);$('readT').setAttribute('aria-pressed',S.read);
   info();
 }
 
@@ -217,6 +224,7 @@ function testSay(){const l=L();try{speechSynthesis.cancel()}catch(e){}const u=ne
 $('rate').addEventListener('input',e=>{S.rate=+e.target.value;store.set('rate',S.rate);$('rateV').textContent='×'+S.rate.toFixed(1)});
 $('rep').addEventListener('click',()=>{S.rep=!S.rep;store.set('rep',S.rep);sheetUI()});
 $('jaSpeak').addEventListener('click',()=>{S.jaSpeak=!S.jaSpeak;store.set('jaSpeak',S.jaSpeak);sheetUI()});
+$('readT').addEventListener('click',()=>{S.read=!S.read;store.set('read',S.read);sheetUI();render()});
 $('restart').addEventListener('click',()=>{S.idx=0;phase=0;render();$('sheet').classList.remove('open')});
 document.addEventListener('keydown',e=>{if($('sheet').classList.contains('open'))return;
   if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' '||e.key==='Enter'){e.preventDefault();fwd()}
