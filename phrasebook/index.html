@@ -153,7 +153,7 @@ function score(v,tag){let s=0;const n=v.name;
   if(/google/i.test(n))s+=80;if(/siri/i.test(n))s+=90;if(BAD.test(n))s-=200;
   if(v.lang.replace('_','-')===tag)s+=10;if(tag==='th-TH'&&/niwat|male|ชาย/i.test(n)&&!/female/i.test(n))s+=60;if(v.default)s+=1;return s}
 function cands(tag){const p=tag.slice(0,2).toLowerCase();return voices.filter(v=>v.lang.toLowerCase().startsWith(p)).sort((a,b)=>score(b,tag)-score(a,tag))}
-function pick(tag){const c=cands(tag);if(!c.length)return null;const saved=store.get('voice.'+tag,null);return c.find(v=>v.voiceURI===saved)||c[0]}
+function pick(tag){const c=cands(tag);if(!c.length)return null;const saved=store.get('voice2.'+tag,null);return c.find(v=>v.voiceURI===saved)||c[c.length-1]}
 function info(){
   const l=L();const has=voices.length?!!pick(l.v):null;
   $('warn').textContent=has===false?`この端末に${l.n}の音声がありません（設定の「もっときれいな声にするには」を参照）`:'';
@@ -219,7 +219,7 @@ $('close').addEventListener('click',()=>$('sheet').classList.remove('open'));
 $('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').classList.remove('open')});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.cat=+b.dataset.c;store.set('cat',S.cat);S.idx=0;phase=0;build();render();sheetUI()});
 $('order').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;S.order=b.dataset.v;store.set('order',S.order);if(S.order==='rnd'){S.seed=Math.floor(Math.random()*2e9)+1;store.set('seed',S.seed)}S.idx=0;phase=0;build();render();sheetUI()});
-$('vsel').addEventListener('change',e=>{const l=L(),v=cands(l.v)[+e.target.value];if(v){store.set('voice.'+l.v,v.voiceURI);info();if(deck[S.idx])testSay()}});
+$('vsel').addEventListener('change',e=>{const l=L(),v=cands(l.v)[+e.target.value];if(v){store.set('voice2.'+l.v,v.voiceURI);info();if(deck[S.idx])testSay()}});
 $('vtest').addEventListener('click',()=>testSay());
 function testSay(){const l=L();try{speechSynthesis.cancel()}catch(e){}const u=new SpeechSynthesisUtterance(deck[S.idx].s[l.i]);u.lang=l.v;u.rate=S.rate;const v=pick(l.v);if(v)u.voice=v;speechSynthesis.speak(u)}
 $('rate').addEventListener('input',e=>{S.rate=+e.target.value;store.set('rate',S.rate);$('rateV').textContent='×'+S.rate.toFixed(1)});
